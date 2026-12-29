@@ -11,9 +11,9 @@ Inoffizielle Fan-Seite zu den Zeichentrick-Kurzfilmen des YouTube-Kanals [Mr. Ma
 - **82 Figuren**, jede mit einem Standbild aus dem Video, ihrer Rolle, Spitznamen, einer kurzen Beschreibung und Links zu den Videos, in denen sie vorkommt
 - **Vier Welten:** Herberts Show, das Tiroler Dorf, Wien, Parodien und Sonstiges
 - **Beziehungskarte** der 26 wichtigsten Figuren
-- **Tabelle aller 51 Beziehungen**, jede als „belegt“ oder „vermutet“ markiert
+- **Tabelle aller 52 Beziehungen**, jede als „belegt“ oder „vermutet“ markiert
 - **Nur erwähnt oder gehört:** Figuren, die nie im Bild sind, etwa Margot, der Bub vom Plona oder Dr. Feldgruber
-- **37 ausgewertete Videos** mit Links zum Original
+- **38 Videos** mit Links zum Original
 
 ## So bedienst du sie
 
@@ -40,7 +40,7 @@ Wer im System „Bewegung reduzieren“ eingestellt hat, bekommt die Seite ohne 
 
 ## Woher die Angaben stammen
 
-Stand 20. November 2026. Grundlage sind die Untertitel aller Videos des Kanals, dazu Titel, Beschreibungen und Sprecherangaben.
+Stand 29. Dezember 2026. Grundlage sind die Untertitel der Videos des Kanals, dazu Titel, Beschreibungen und Sprecherangaben. Ausnahme: „Der Huthandel, Teil 2“ ist bisher nur nach Beschreibung und Vorschaubildern eingetragen.
 
 - **Belegt** heißt: im Video gesagt oder gezeigt, oder in der Beschreibung genannt.
 - **Vermutet** heißt: aus dem Aussehen einer Figur, aus Merch-Namen oder aus automatisch erkannten Untertiteln geschlossen.

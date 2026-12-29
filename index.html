@@ -511,7 +511,7 @@ dialog#pf::backdrop{background:rgba(6,9,24,.8);backdrop-filter:blur(6px);-webkit
   </div>
   <p>Idee, Zusammenstellung und Umsetzung: Tunefish, ein Fan der Videos. Entstanden mit KI-Unterstützung (Claude Code).</p>
   <p><b>Inoffizielle Fan-Seite.</b> Kein Angebot von Manuel Cavaleras und nicht mit ihm verbunden. Alle Figuren und Bilder gehören ihrem Schöpfer: <a href="https://www.youtube.com/@manuelcavaleras" target="_blank" rel="noopener">youtube.com/@manuelcavaleras</a></p>
-  <p>Quellen: die Videos des Kanals mit ihren Untertiteln, Titeln und Beschreibungen, Sprecherangaben in diesen Texten und die Design-Namen im Spreadshop des Kanals. Stand: 20. November 2026.</p>
+  <p>Quellen: die Videos des Kanals mit ihren Untertiteln, Titeln und Beschreibungen, Sprecherangaben in diesen Texten und die Design-Namen im Spreadshop des Kanals. Stand: 29. Dezember 2026. „Der Huthandel, Teil 2“ ist bisher nur nach Beschreibung und Vorschaubildern eingetragen.</p>
   <p>Nicht aufgenommen: die Musikvideos, die Realfilme von 2005 bis 2009 und „Wienliebe“, das aus fremden Fernsehausschnitten besteht.</p>
 </footer>
 </div>
@@ -545,7 +545,7 @@ const V={
  vienna6:['6 Rules for Surviving Vienna','bEkUqRMPC-Y'], krampus:['The Krampus is coming to town','ScYQVkO786s'],
  easter:['The Easter Bunny isn\'t coming this year','CkXS4EcP5DI'],
  steuer:['Der Steuersünder','eRgjMVUvsvk'], medizin:['Dorfmedizin','RAwUqTacQ2Q'], geruecht:['Dorfgerücht (Kennsch mi jo)','DOXIA9J9YKU'],
- hut:['Der Hut-Handel','jsTNGdo325k'], eis:['Veganer Eissalon eröffnet in Osttirol','hhypLGsWdDo'],
+ hut:['Der Huthandel, Teil 1','jsTNGdo325k'], hut2:['Der Huthandel, Teil 2: Der Austausch-Hut','ksFTQ_EjVjI'], eis:['Veganer Eissalon eröffnet in Osttirol','hhypLGsWdDo'],
  hittl3:['Ins Hittl g\'schaut 3: Vater und Sohn','hrksmPMyZv4'], hittl4:['Ins Hittl g\'schaut 4: Das Alm-Date','k4j5zL1D4zw'],
  hittl5:['Ins Hittl g\'schaut 5: Die Stadträtin','DXJkXea-Dto'], krippe:['Ins Hittl g\'schaut Weihnachts-Special','oFtXhxzy7Ps'],
  alm:['Almgespräch','umUtYTdiu5k'], thema:['Gesprächsthema Nummer 1 in Tirol','DSnUaMiR4zQ'], telefon:['Telefonieren auf Österreichisch','GSViF4tf-Fc'],
@@ -623,11 +623,11 @@ const chars=[
   d:'Ihn hat es bei der Stallerbrücke hinuntergeschmissen, ein bisschen rauschig. Er erzählt es einem Einzigen, und am Ende erzählt es ihm sein eigener früherer Sitznachbar zurück.',
   r:['Vertraut sich Gumpitsch an','War vier Jahre Sitznachbar von Ruppert'],v:['geruecht']},
  {w:'village',n:'Gumpitsch',img:'gumpitsch',sure:1,role:'Hutladenbesitzer und Tratschkopf',aka:['der alte Gumpitsch'],
-  d:'Hütet im Laden den „Original Stieglitza“ und verkauft ihn dann doch um 50 Euro. Im Dorfgerücht ist er der Erste, der „nix sagt“. Laut Sepp hat er außerdem den Bertl überfahren. Gesprochen von Manuel Cavaleras.',
-  r:['Verkauft Ploner den Stieglitza-Hut','Erzählt Sepps Missgeschick weiter'],v:['hut','geruecht']},
+  d:'Hütet im Laden den „Original Stieglitza“ und verkauft ihn dann doch um 50 Euro. In Teil 2 steht Ploner mit dem kaputten Hut wieder im Laden. Im Dorfgerücht ist er der Erste, der „nix sagt“. Laut Sepp hat er außerdem den Bertl überfahren. Gesprochen von Manuel Cavaleras.',
+  r:['Verkauft Ploner den Stieglitza-Hut','Bekommt ihn kaputt zurückgebracht','Erzählt Sepps Missgeschick weiter'],v:['hut','hut2','geruecht']},
  {w:'village',n:'Ploner',img:'ploner',sure:1,role:'Hutkunde, früher Speckhändler',aka:['der alte Plona'],
-  d:'Sucht sich den einen Hut aus, der nicht zum Verkauf steht, und handelt ihn herunter. Später heißt es, der alte Plona habe seinen Speckhandel zugesperrt und stolziere seit der Pension mit seinem Hut herum. Gesprochen von Peter Hafele.',
-  r:['Kunde von Gumpitsch','Hat einen Sohn, den „Bub vom Plona“ (nie im Bild)','Peppi Raffl schwört auf seinen Speck'],v:['hut','eis','edith3']},
+  d:'Sucht sich den einen Hut aus, der nicht zum Verkauf steht, und handelt ihn herunter. In Teil 2 will er ihn mit einem schwarzen Loch reklamieren und hofft auf Garantie. Anderswo heißt es, der alte Plona habe seinen Speckhandel zugesperrt und stolziere seit der Pension mit seinem Hut herum. Gesprochen von Peter Hafele.',
+  r:['Kunde von Gumpitsch','Reklamiert bei ihm den kaputten Hut','Hat einen Sohn, den „Bub vom Plona“ (nie im Bild)','Peppi Raffl schwört auf seinen Speck'],v:['hut','hut2','eis','edith3']},
  {w:'village',n:'Hannelores Mann',img:'hannelores-mann',sure:1,role:'Zweiter in der Gerüchtekette',aka:[],
   d:'Hört es von Gumpitsch und verspricht, seiner Frau nichts zu erzählen. Namenlos.',
   r:['Verheiratet mit Hannelore'],v:['geruecht']},
@@ -845,6 +845,7 @@ const rels=[
  ['Ruppert (Dorfgerücht)','dieselbe Figur wie','Ruppert Kofler',0],
  ['Gumpitsch','überfuhr','Bertl, den Bock vom Tegler-Bauer',1],
  ['Ploner','Kunde von','Gumpitsch',1],
+ ['Ploner','reklamiert den kaputten Hut bei','Gumpitsch',1],
  ['Ploner','Vater von','dem Bub vom Plona',1],
  ['Peppi Raffl','Gast bei','Edith',1],
  ['Peppi Raffl','verwechselt und verschleppt','Gamper',1],

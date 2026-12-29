@@ -32,8 +32,8 @@ Ein Standbild pro Figur, aus den Videos des Kanals [Mr. Manuel Cavaleras](https:
 | [tourist.jpg](tourist.jpg) | Der Tourist | [Dorfmedizin](https://www.youtube.com/watch?v=RAwUqTacQ2Q&t=68s) | 1:08 | Spricht nur Englisch, Bein ausgekegelt |
 | [notarzt.jpg](notarzt.jpg) | Der Notarzt | [Dorfmedizin](https://www.youtube.com/watch?v=RAwUqTacQ2Q&t=165s) | 2:45 | Vom Bub gerufen |
 | [sepp-kruatlhuba.jpg](sepp-kruatlhuba.jpg) | Sepp (Joseph) Kruatlhuba | [Dorfgerücht (Kennsch mi jo)](https://www.youtube.com/watch?v=DOXIA9J9YKU&t=6s) | 0:06 | Magister, Referatsleiter Gartenzaunsanierung |
-| [gumpitsch.jpg](gumpitsch.jpg) | Gumpitsch | [Der Hut-Handel - Ein Tiroler Alltagsgespräch](https://www.youtube.com/watch?v=jsTNGdo325k&t=84s) | 1:24 | Hutladenbesitzer; im Dorfgerücht der „Tratschkopf“ |
-| [ploner.jpg](ploner.jpg) | Ploner („der alte Plona“) | [Der Hut-Handel - Ein Tiroler Alltagsgespräch](https://www.youtube.com/watch?v=jsTNGdo325k&t=28s) | 0:28 | Hutkunde; früher Speckhandel Plona |
+| [gumpitsch.jpg](gumpitsch.jpg) | Gumpitsch | [Der Huthandel, Teil 1 - Ein Tiroler Alltagsgespräch](https://www.youtube.com/watch?v=jsTNGdo325k&t=84s) | 1:24 | Hutladenbesitzer; im Dorfgerücht der „Tratschkopf“ |
+| [ploner.jpg](ploner.jpg) | Ploner („der alte Plona“) | [Der Huthandel, Teil 1 - Ein Tiroler Alltagsgespräch](https://www.youtube.com/watch?v=jsTNGdo325k&t=28s) | 0:28 | Hutkunde; früher Speckhandel Plona |
 | [hannelores-mann.jpg](hannelores-mann.jpg) | Hannelores Mann | [Dorfgerücht (Kennsch mi jo)](https://www.youtube.com/watch?v=DOXIA9J9YKU&t=47s) | 0:47 | Zweiter in der Gerüchtekette, namenlos |
 | [hannelore.jpg](hannelore.jpg) | Hannelore | [Dorfgerücht (Kennsch mi jo)](https://www.youtube.com/watch?v=DOXIA9J9YKU&t=67s) | 1:07 | Arbeitet im Salon |
 | [kundin-mit-lockenwicklern.jpg](kundin-mit-lockenwicklern.jpg) | Kundin im Salon | [Dorfgerücht (Kennsch mi jo)](https://www.youtube.com/watch?v=DOXIA9J9YKU&t=88s) | 1:28 | Erzählt es dem Ruppert weiter |
